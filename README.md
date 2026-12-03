@@ -1,5 +1,5 @@
 # 💫 About Me:
-i am a student
+i am a Pavan R
 
 
 ## 🌐 Socials:
